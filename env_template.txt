@@ -1,0 +1,28 @@
+# Copy this content to a file named .env in your project directory
+# Make sure there are NO spaces around the = sign
+
+# Hugging Face (choose one; token must start with hf_)
+HUGGINGFACE_API_TOKEN=hf_your_token_here
+HUGGINGFACEHUB_API_TOKEN=hf_your_token_here
+
+# Optional: choose an HF Inference model explicitly (public chat/instruct model)
+# HUGGINGFACE_INFER_MODEL=TinyLlama/TinyLlama-1.1B-Chat-v1.0
+
+# Text-to-Speech providers (all optional)
+# ElevenLabs
+ELEVENLABS_API_KEY=your_elevenlabs_key_here
+ELEVENLABS_VOICE_ID_EN_US=
+ELEVENLABS_VOICE_ID_EN_UK=
+ELEVENLABS_VOICE_ID_EN_IN=
+
+# Azure Speech
+AZURE_SPEECH_KEY=
+AZURE_SPEECH_REGION=
+
+# Piper (local TTS)
+PIPER_VOICE_EN_US=
+PIPER_VOICE_EN_UK=
+PIPER_VOICE_EN_IN=
+
+# Example:
+# HUGGINGFACE_API_TOKEN=hf_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
